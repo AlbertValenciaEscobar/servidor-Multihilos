@@ -6,6 +6,8 @@ public final class ServidorWeb {
       int puerto = 6789;
       ServerSocket socketEscucha = new ServerSocket(puerto);
 
+      System.out.println("Servidor iniciado en el puerto " + puerto);
+
       while(true){
          Socket conexion = socketEscucha.accept();
          SolicitudHttp solicitud = new SolicitudHttp(conexion);
